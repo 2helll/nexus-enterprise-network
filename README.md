@@ -64,13 +64,13 @@ All configuration commands are in [COMMANDS.md](COMMANDS.md).
 ### DHCP pools
 ![DHCP pools](screenshots/4_dhcp_pools.png)
 
-<!-- Add after taking the screenshots, then remove the comment markers
-### SSH
+### SSH works, Telnet is closed
 ![SSH](screenshots/5_ssh.png)
 
-### ACL
+### ACL: staff reach the printer but not management
 ![ACL](screenshots/6_acl.png)
--->
+
+More configuration screenshots are in [screenshots/config](screenshots/config).
 
 ## Lab limitations
 
